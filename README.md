@@ -43,6 +43,7 @@ Please find sonic-otn high level design [here](https://github.com/sonic-otn/SONi
 
 | Repository | Summary | Status | Contributors | Reviewers | PR / Document Link |
 | --- | --- | --- | --- | --- | --- |
+| sonic-otn/sonic-swss | Support OTN attenuator and amplifier | Merged | Molex | Accelink | [#3](https://github.com/sonic-otn/sonic-swss/pull/3) |
 | sonic-otn/sonic-buildimage | Add OTN virtual platform, extensions, and CLI filter | Open | Molex | Not recorded | [#31](https://github.com/sonic-otn/sonic-buildimage/pull/31) |
 | sonic-otn/sonic-mgmt-common | Support multiple databases | Open | Nokia | Alibaba, Accelink | [#14](https://github.com/sonic-otn/sonic-mgmt-common/pull/14) |
 | sonic-otn/SONiC | SONiC-OTN High-Level Design (HLD) | In progress | Alibaba, Microsoft, Molex, Nokia, Cisco, Accelink | Not recorded | [HLD Document](https://github.com/sonic-otn/SONiC/blob/otn-hld/doc/otn/sonic-otn-developer-guide.md) |
